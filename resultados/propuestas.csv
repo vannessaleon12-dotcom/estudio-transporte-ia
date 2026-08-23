@@ -1,0 +1,22 @@
+ubicacion,problema,menciones,franja_prioritaria,prioridad,propuesta
+Portal de las Américas,Tiempo de espera,7,hora pico de la mañana,Alta,Revisar tiempos programados y ajustar la oferta en la franja con mayor reporte.
+Portal del Norte,Tiempo de espera,7,hora pico de la tarde,Alta,Revisar tiempos programados y ajustar la oferta en la franja con mayor reporte.
+Avenida Jiménez,Congestión,6,mediodía,Alta,"Reforzar gestión de filas, accesos y despacho; evaluar servicios de apoyo en hora pico."
+Avenida Jiménez,Retrasos,6,mediodía,Alta,Contrastar con tiempos reales de operación y revisar causas recurrentes del retraso.
+Banderas,Tiempo de espera,6,mediodía,Alta,Revisar tiempos programados y ajustar la oferta en la franja con mayor reporte.
+Calle 100,Retrasos,6,mañana,Alta,Contrastar con tiempos reales de operación y revisar causas recurrentes del retraso.
+Portal 80,Retrasos,6,hora pico de la tarde,Alta,Contrastar con tiempos reales de operación y revisar causas recurrentes del retraso.
+Portal 80,Tiempo de espera,6,mañana,Alta,Revisar tiempos programados y ajustar la oferta en la franja con mayor reporte.
+Ricaurte,Congestión,6,mañana,Alta,"Reforzar gestión de filas, accesos y despacho; evaluar servicios de apoyo en hora pico."
+Banderas,Baja frecuencia,5,hora pico de la mañana,Media,Analizar intervalos y aumentar frecuencia si los datos operacionales confirman la demanda.
+Calle 100,Congestión,5,mediodía,Media,"Reforzar gestión de filas, accesos y despacho; evaluar servicios de apoyo en hora pico."
+Portal de las Américas,Baja frecuencia,5,hora pico de la mañana,Media,Analizar intervalos y aumentar frecuencia si los datos operacionales confirman la demanda.
+Portal del Norte,Congestión,5,hora pico de la mañana,Media,"Reforzar gestión de filas, accesos y despacho; evaluar servicios de apoyo en hora pico."
+Ricaurte,Seguridad,5,hora pico de la mañana,Media,Priorizar verificación con el equipo de seguridad y reforzar presencia en la franja reportada.
+Tunal,Baja frecuencia,5,hora pico de la mañana,Media,Analizar intervalos y aumentar frecuencia si los datos operacionales confirman la demanda.
+Universidades,Baja frecuencia,5,mediodía,Media,Analizar intervalos y aumentar frecuencia si los datos operacionales confirman la demanda.
+Avenida Jiménez,Seguridad,4,noche,Media,Priorizar verificación con el equipo de seguridad y reforzar presencia en la franja reportada.
+Banderas,Información,4,noche,Media,"Actualizar señalización, pantallas y canales digitales con información verificable."
+Portal de las Américas,Estado del vehículo,4,mediodía,Media,Escalar a mantenimiento preventivo y verificar el estado de la flota asociada.
+Tunal,Seguridad,4,noche,Media,Priorizar verificación con el equipo de seguridad y reforzar presencia en la franja reportada.
+Universidades,Información,4,hora pico de la mañana,Media,"Actualizar señalización, pantallas y canales digitales con información verificable."

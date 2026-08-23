@@ -1,0 +1,6 @@
+pandas>=2.0
+matplotlib>=3.7
+spacy>=3.8
+selenium>=4.20
+pytest>=8.0
+hypothesis>=6.100

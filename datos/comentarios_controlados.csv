@@ -1,0 +1,121 @@
+id,texto,categoria_esperada,ubicacion_esperada,franja,fuente
+57,Pasan muy pocos buses por Portal de las Américas en la hora pico de la mañana.,Baja frecuencia,Portal de las Américas,hora pico de la mañana,muestra_controlada
+120,Se necesita más mantenimiento de los buses que pasan por Portal de las Américas.,Estado del vehículo,Portal de las Américas,mediodía,muestra_controlada
+14,En Portal del Norte la espera es demasiado larga esta mediodía.,Tiempo de espera,Portal del Norte,mediodía,muestra_controlada
+97,Hay preocupación por la seguridad de los usuarios en Avenida Jiménez.,Seguridad,Avenida Jiménez,noche,muestra_controlada
+53,Pasan muy pocos buses por Portal de las Américas en la hora pico de la tarde.,Baja frecuencia,Portal de las Américas,hora pico de la tarde,muestra_controlada
+104,No hay información clara sobre los servicios en Banderas.,Información,Banderas,noche,muestra_controlada
+108,No hay información clara sobre los servicios en Portal del Norte.,Información,Portal del Norte,mediodía,muestra_controlada
+102,Faltan avisos y orientación para los usuarios en Portal del Norte.,Información,Portal del Norte,mañana,muestra_controlada
+107,La ruta no aparece bien informada en Banderas.,Información,Banderas,mañana,muestra_controlada
+31,Ricaurte está demasiado lleno en la hora pico de la tarde.,Congestión,Ricaurte,hora pico de la tarde,muestra_controlada
+43,Ricaurte está demasiado lleno en la mediodía.,Congestión,Ricaurte,mediodía,muestra_controlada
+16,"Mucho tiempo de espera en Banderas, especialmente en la hora pico de la mañana.",Tiempo de espera,Banderas,hora pico de la mañana,muestra_controlada
+48,Hay mucha congestión y aglomeración en Avenida Jiménez.,Congestión,Avenida Jiménez,mediodía,muestra_controlada
+62,La frecuencia del servicio en Tunal es muy baja.,Baja frecuencia,Tunal,hora pico de la mañana,muestra_controlada
+20,"Mucho tiempo de espera en Banderas, especialmente en la noche.",Tiempo de espera,Banderas,noche,muestra_controlada
+45,Las filas en Portal del Norte están enormes durante la hora pico de la mañana.,Congestión,Portal del Norte,hora pico de la mañana,muestra_controlada
+77,Otra vez hay retraso del servicio en Avenida Jiménez.,Retrasos,Avenida Jiménez,noche,muestra_controlada
+71,El servicio viene demorado en Avenida Jiménez.,Retrasos,Avenida Jiménez,mediodía,muestra_controlada
+92,Reportaron un robo cerca de Tunal y hace falta vigilancia.,Seguridad,Tunal,noche,muestra_controlada
+37,Las filas en Portal del Norte están enormes durante la mañana.,Congestión,Portal del Norte,mañana,muestra_controlada
+21,Llevo 16 minutos esperando el bus en Portal de las Américas.,Tiempo de espera,Portal de las Américas,hora pico de la mañana,muestra_controlada
+76,Se reportan retrasos constantes en Calle 100 durante la mediodía.,Retrasos,Calle 100,mediodía,muestra_controlada
+93,Hay preocupación por la seguridad de los usuarios en Ricaurte.,Seguridad,Ricaurte,hora pico de la mañana,muestra_controlada
+91,Se siente mucha inseguridad en Avenida Jiménez durante la mediodía.,Seguridad,Avenida Jiménez,mediodía,muestra_controlada
+89,Hay preocupación por la seguridad de los usuarios en Tunal.,Seguridad,Tunal,hora pico de la tarde,muestra_controlada
+75,El servicio viene demorado en Portal 80.,Retrasos,Portal 80,mañana,muestra_controlada
+100,No hay información clara sobre los servicios en Universidades.,Información,Universidades,hora pico de la mañana,muestra_controlada
+90,La zona de Ricaurte se siente peligrosa en la mañana.,Seguridad,Ricaurte,mañana,muestra_controlada
+15,Ya van 42 minutos y el servicio no llega a Portal 80.,Tiempo de espera,Portal 80,noche,muestra_controlada
+17,Llevo 22 minutos esperando el bus en Portal de las Américas.,Tiempo de espera,Portal de las Américas,hora pico de la tarde,muestra_controlada
+101,La pantalla de Banderas no muestra cuándo llega el siguiente bus.,Información,Banderas,hora pico de la tarde,muestra_controlada
+39,Ricaurte está demasiado lleno en la noche.,Congestión,Ricaurte,noche,muestra_controlada
+60,El intervalo entre buses en Universidades es demasiado largo.,Baja frecuencia,Universidades,mediodía,muestra_controlada
+4,"Mucho tiempo de espera en Banderas, especialmente en la mediodía.",Tiempo de espera,Banderas,mediodía,muestra_controlada
+8,"Mucho tiempo de espera en Banderas, especialmente en la mañana.",Tiempo de espera,Banderas,mañana,muestra_controlada
+67,En Banderas necesitamos más buses durante la hora pico de la mañana.,Baja frecuencia,Banderas,hora pico de la mañana,muestra_controlada
+38,El acceso a Calle 100 está colapsado por la cantidad de usuarios.,Congestión,Calle 100,mediodía,muestra_controlada
+58,La frecuencia del servicio en Tunal es muy baja.,Baja frecuencia,Tunal,hora pico de la tarde,muestra_controlada
+42,El acceso a Calle 100 está colapsado por la cantidad de usuarios.,Congestión,Calle 100,mañana,muestra_controlada
+47,Ricaurte está demasiado lleno en la mañana.,Congestión,Ricaurte,mañana,muestra_controlada
+85,Otra vez hay retraso del servicio en Calle 100.,Retrasos,Calle 100,mañana,muestra_controlada
+30,El acceso a Calle 100 está colapsado por la cantidad de usuarios.,Congestión,Calle 100,hora pico de la mañana,muestra_controlada
+50,La frecuencia del servicio en Tunal es muy baja.,Baja frecuencia,Tunal,mediodía,muestra_controlada
+11,Ya van 14 minutos y el servicio no llega a Portal 80.,Tiempo de espera,Portal 80,hora pico de la mañana,muestra_controlada
+19,Ya van 36 minutos y el servicio no llega a Portal 80.,Tiempo de espera,Portal 80,mediodía,muestra_controlada
+79,El servicio viene demorado en Calle 100.,Retrasos,Calle 100,hora pico de la tarde,muestra_controlada
+29,Las filas en Portal del Norte están enormes durante la noche.,Congestión,Portal del Norte,noche,muestra_controlada
+55,En Banderas necesitamos más buses durante la mediodía.,Baja frecuencia,Banderas,mediodía,muestra_controlada
+44,Hay mucha congestión y aglomeración en Avenida Jiménez.,Congestión,Avenida Jiménez,noche,muestra_controlada
+35,Ricaurte está demasiado lleno en la hora pico de la mañana.,Congestión,Ricaurte,hora pico de la mañana,muestra_controlada
+2,En Portal del Norte la espera es demasiado larga esta hora pico de la tarde.,Tiempo de espera,Portal del Norte,hora pico de la tarde,muestra_controlada
+65,Pasan muy pocos buses por Portal de las Américas en la mediodía.,Baja frecuencia,Portal de las Américas,mediodía,muestra_controlada
+41,Las filas en Portal del Norte están enormes durante la hora pico de la tarde.,Congestión,Portal del Norte,hora pico de la tarde,muestra_controlada
+82,Los buses están llegando tarde a Calle 100 esta noche.,Retrasos,Calle 100,noche,muestra_controlada
+52,El intervalo entre buses en Universidades es demasiado largo.,Baja frecuencia,Universidades,hora pico de la mañana,muestra_controlada
+81,Otra vez hay retraso del servicio en Portal 80.,Retrasos,Portal 80,mediodía,muestra_controlada
+96,Reportaron un robo cerca de Ricaurte y hace falta vigilancia.,Seguridad,Ricaurte,mediodía,muestra_controlada
+117,El vehículo estaba sucio y con una puerta fallando en Portal de las Américas.,Estado del vehículo,Portal de las Américas,hora pico de la mañana,muestra_controlada
+103,La ruta no aparece bien informada en Universidades.,Información,Universidades,mediodía,muestra_controlada
+86,Los buses están llegando tarde a Avenida Jiménez esta mediodía.,Retrasos,Avenida Jiménez,mediodía,muestra_controlada
+36,Hay mucha congestión y aglomeración en Avenida Jiménez.,Congestión,Avenida Jiménez,hora pico de la tarde,muestra_controlada
+23,Ya van 30 minutos y el servicio no llega a Portal 80.,Tiempo de espera,Portal 80,mañana,muestra_controlada
+59,En Banderas necesitamos más buses durante la mañana.,Baja frecuencia,Banderas,mañana,muestra_controlada
+6,En Portal del Norte la espera es demasiado larga esta hora pico de la mañana.,Tiempo de espera,Portal del Norte,hora pico de la mañana,muestra_controlada
+74,Los buses están llegando tarde a Avenida Jiménez esta hora pico de la tarde.,Retrasos,Avenida Jiménez,hora pico de la tarde,muestra_controlada
+34,El acceso a Calle 100 está colapsado por la cantidad de usuarios.,Congestión,Calle 100,noche,muestra_controlada
+68,El intervalo entre buses en Universidades es demasiado largo.,Baja frecuencia,Universidades,hora pico de la tarde,muestra_controlada
+13,Llevo 28 minutos esperando el bus en Portal de las Américas.,Tiempo de espera,Portal de las Américas,mañana,muestra_controlada
+112,Se necesita más mantenimiento de los buses que pasan por Portal 80.,Estado del vehículo,Portal 80,hora pico de la mañana,muestra_controlada
+7,Ya van 20 minutos y el servicio no llega a Portal 80.,Tiempo de espera,Portal 80,hora pico de la tarde,muestra_controlada
+88,Reportaron un robo cerca de Avenida Jiménez y hace falta vigilancia.,Seguridad,Avenida Jiménez,hora pico de la mañana,muestra_controlada
+95,Se siente mucha inseguridad en Tunal durante la mañana.,Seguridad,Tunal,mañana,muestra_controlada
+22,En Portal del Norte la espera es demasiado larga esta hora pico de la tarde.,Tiempo de espera,Portal del Norte,hora pico de la tarde,muestra_controlada
+106,Faltan avisos y orientación para los usuarios en Universidades.,Información,Universidades,hora pico de la tarde,muestra_controlada
+51,En Banderas necesitamos más buses durante la noche.,Baja frecuencia,Banderas,noche,muestra_controlada
+78,Los buses están llegando tarde a Portal 80 esta hora pico de la mañana.,Retrasos,Portal 80,hora pico de la mañana,muestra_controlada
+25,Llevo 44 minutos esperando el bus en Portal de las Américas.,Tiempo de espera,Portal de las Américas,noche,muestra_controlada
+69,Otra vez hay retraso del servicio en Portal 80.,Retrasos,Portal 80,hora pico de la tarde,muestra_controlada
+99,Se siente mucha inseguridad en Ricaurte durante la hora pico de la tarde.,Seguridad,Ricaurte,hora pico de la tarde,muestra_controlada
+61,Pasan muy pocos buses por Portal de las Américas en la noche.,Baja frecuencia,Portal de las Américas,noche,muestra_controlada
+63,En Banderas necesitamos más buses durante la hora pico de la tarde.,Baja frecuencia,Banderas,hora pico de la tarde,muestra_controlada
+105,La pantalla de Portal del Norte no muestra cuándo llega el siguiente bus.,Información,Portal del Norte,hora pico de la mañana,muestra_controlada
+28,Hay mucha congestión y aglomeración en Avenida Jiménez.,Congestión,Avenida Jiménez,mediodía,muestra_controlada
+80,Se reportan retrasos constantes en Avenida Jiménez durante la mañana.,Retrasos,Avenida Jiménez,mañana,muestra_controlada
+109,La pantalla de Universidades no muestra cuándo llega el siguiente bus.,Información,Universidades,noche,muestra_controlada
+83,El servicio viene demorado en Avenida Jiménez.,Retrasos,Avenida Jiménez,hora pico de la mañana,muestra_controlada
+24,"Mucho tiempo de espera en Banderas, especialmente en la mediodía.",Tiempo de espera,Banderas,mediodía,muestra_controlada
+70,Los buses están llegando tarde a Calle 100 esta mañana.,Retrasos,Calle 100,mañana,muestra_controlada
+26,En Portal del Norte la espera es demasiado larga esta hora pico de la mañana.,Tiempo de espera,Portal del Norte,hora pico de la mañana,muestra_controlada
+33,Las filas en Portal del Norte están enormes durante la mediodía.,Congestión,Portal del Norte,mediodía,muestra_controlada
+32,Hay mucha congestión y aglomeración en Avenida Jiménez.,Congestión,Avenida Jiménez,mañana,muestra_controlada
+9,Llevo 34 minutos esperando el bus en Portal de las Américas.,Tiempo de espera,Portal de las Américas,mediodía,muestra_controlada
+27,Ricaurte está demasiado lleno en la mañana.,Congestión,Ricaurte,mañana,muestra_controlada
+5,Llevo 40 minutos esperando el bus en Portal de las Américas.,Tiempo de espera,Portal de las Américas,noche,muestra_controlada
+72,Se reportan retrasos constantes en Portal 80 durante la noche.,Retrasos,Portal 80,noche,muestra_controlada
+73,Otra vez hay retraso del servicio en Calle 100.,Retrasos,Calle 100,hora pico de la mañana,muestra_controlada
+119,El bus que salió de Tunal estaba en mal estado.,Estado del vehículo,Tunal,mañana,muestra_controlada
+12,"Mucho tiempo de espera en Banderas, especialmente en la hora pico de la tarde.",Tiempo de espera,Banderas,hora pico de la tarde,muestra_controlada
+1,Llevo 12 minutos esperando el bus en Portal de las Américas.,Tiempo de espera,Portal de las Américas,hora pico de la mañana,muestra_controlada
+46,El acceso a Calle 100 está colapsado por la cantidad de usuarios.,Congestión,Calle 100,hora pico de la tarde,muestra_controlada
+84,Se reportan retrasos constantes en Portal 80 durante la hora pico de la tarde.,Retrasos,Portal 80,hora pico de la tarde,muestra_controlada
+113,El vehículo estaba sucio y con una puerta fallando en Tunal.,Estado del vehículo,Tunal,hora pico de la tarde,muestra_controlada
+116,Se necesita más mantenimiento de los buses que pasan por Tunal.,Estado del vehículo,Tunal,noche,muestra_controlada
+54,La frecuencia del servicio en Tunal es muy baja.,Baja frecuencia,Tunal,mañana,muestra_controlada
+110,Faltan avisos y orientación para los usuarios en Banderas.,Información,Banderas,hora pico de la mañana,muestra_controlada
+66,La frecuencia del servicio en Tunal es muy baja.,Baja frecuencia,Tunal,noche,muestra_controlada
+114,El estado del bus que pasó por Portal de las Américas no fue adecuado.,Estado del vehículo,Portal de las Américas,mañana,muestra_controlada
+40,Hay mucha congestión y aglomeración en Avenida Jiménez.,Congestión,Avenida Jiménez,hora pico de la mañana,muestra_controlada
+10,En Portal del Norte la espera es demasiado larga esta noche.,Tiempo de espera,Portal del Norte,noche,muestra_controlada
+18,En Portal del Norte la espera es demasiado larga esta mañana.,Tiempo de espera,Portal del Norte,mañana,muestra_controlada
+115,El bus que salió de Portal 80 estaba en mal estado.,Estado del vehículo,Portal 80,mediodía,muestra_controlada
+94,La zona de Avenida Jiménez se siente peligrosa en la hora pico de la tarde.,Seguridad,Avenida Jiménez,hora pico de la tarde,muestra_controlada
+56,El intervalo entre buses en Universidades es demasiado largo.,Baja frecuencia,Universidades,noche,muestra_controlada
+49,Pasan muy pocos buses por Portal de las Américas en la mañana.,Baja frecuencia,Portal de las Américas,mañana,muestra_controlada
+118,El estado del bus que pasó por Portal 80 no fue adecuado.,Estado del vehículo,Portal 80,hora pico de la tarde,muestra_controlada
+98,La zona de Tunal se siente peligrosa en la hora pico de la mañana.,Seguridad,Tunal,hora pico de la mañana,muestra_controlada
+111,El bus que salió de Portal de las Américas estaba en mal estado.,Estado del vehículo,Portal de las Américas,noche,muestra_controlada
+3,Ya van 26 minutos y el servicio no llega a Portal 80.,Tiempo de espera,Portal 80,mañana,muestra_controlada
+64,El intervalo entre buses en Universidades es demasiado largo.,Baja frecuencia,Universidades,mañana,muestra_controlada
+87,Se siente mucha inseguridad en Ricaurte durante la noche.,Seguridad,Ricaurte,noche,muestra_controlada
